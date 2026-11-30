@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-29T11:42:42.225274+00:00",
-  "totalJobs": 1011,
+  "lastUpdated": "2026-11-30T13:12:07.610158+00:00",
+  "totalJobs": 1008,
   "sources": [
     "Anthropic",
     "Ashby",
@@ -10,6 +10,33 @@
     "RemoteOK"
   ],
   "jobs": [
+    {
+      "id": "as-taktile-5e9e948d-ca97-4938-a6a2-89048139bf4a",
+      "company": "Taktile",
+      "position": "Senior Backend Engineer - Team Optimize",
+      "location": "Berlin Office · Iasi Office · London Office · Dublin",
+      "locations": [
+        "Berlin Office",
+        "Iasi Office",
+        "London Office",
+        "Dublin"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "ABOUT THE ROLE\n\nTaktile empowers financial institutions to transform into truly AI-native organizations. We’re growing rapidly with enterprise customers across banks and insurance companies, and we’re looking for a Senior Backend Engineer to join our Engineering team.\n\nTeam Optimize turns decision...",
+      "applyUrl": "https://jobs.ashbyhq.com/taktile/5e9e948d-ca97-4938-a6a2-89048139bf4a",
+      "source": "Ashby",
+      "sourceUrl": "https://jobs.ashbyhq.com/taktile/5e9e948d-ca97-4938-a6a2-89048139bf4a",
+      "postedAt": "2026-11-30T08:52:17.927+00:00",
+      "tags": [
+        "Claude Code",
+        "React",
+        "TypeScript",
+        "Python",
+        "AWS"
+      ],
+      "companyIcon": ""
+    },
     {
       "id": "gr-deliveroo-8205846",
       "company": "Deliveroo ",
@@ -24,7 +51,7 @@
       "applyUrl": "https://job-boards.greenhouse.io/deliveroo/jobs/8205846",
       "source": "Greenhouse",
       "sourceUrl": "https://job-boards.greenhouse.io/deliveroo/jobs/8205846",
-      "postedAt": "2026-11-29T06:12:46-05:00",
+      "postedAt": "2026-11-30T07:45:14-05:00",
       "tags": [
         "Claude Code",
         "Python",
@@ -33,6 +60,475 @@
         "Kubernetes",
         "Cursor",
         "MCP"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-celonis-8037503003",
+      "company": "Celonis",
+      "position": "Deployment Engineer - London",
+      "location": "London, United Kingdom",
+      "locations": [
+        "London, United Kingdom"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
+      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/8037503003?gh_jid=8037503003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/8037503003?gh_jid=8037503003",
+      "postedAt": "2026-11-30T06:47:27-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-celonis-7972958003",
+      "company": "Celonis",
+      "position": "Enterprise AI Consultant",
+      "location": "Munich, Germany",
+      "locations": [
+        "Munich, Germany"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
+      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/7972958003?gh_jid=7972958003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/7972958003?gh_jid=7972958003",
+      "postedAt": "2026-11-30T06:47:27-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-celonis-7727306003",
+      "company": "Celonis",
+      "position": "Lead Deployment Architect",
+      "location": "Munich, Germany",
+      "locations": [
+        "Munich, Germany"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
+      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/7727306003?gh_jid=7727306003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/7727306003?gh_jid=7727306003",
+      "postedAt": "2026-11-30T06:47:27-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-celonis-7928952003",
+      "company": "Celonis",
+      "position": "Lead Deployment Architect - AI",
+      "location": "Munich, Germany",
+      "locations": [
+        "Munich, Germany"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
+      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/7928952003?gh_jid=7928952003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/7928952003?gh_jid=7928952003",
+      "postedAt": "2026-11-30T06:47:27-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-celonis-7815061003",
+      "company": "Celonis",
+      "position": "Lead Deployment Engineer",
+      "location": "Bangalore, India",
+      "locations": [
+        "Bangalore, India"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
+      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/7815061003?gh_jid=7815061003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/7815061003?gh_jid=7815061003",
+      "postedAt": "2026-11-30T06:47:27-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-celonis-8042510003",
+      "company": "Celonis",
+      "position": "Principal Deployment Engineer ",
+      "location": "Tokyo, Japan",
+      "locations": [
+        "Tokyo, Japan"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
+      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/8042510003?gh_jid=8042510003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/8042510003?gh_jid=8042510003",
+      "postedAt": "2026-11-30T06:47:27-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-celonis-8007989003",
+      "company": "Celonis",
+      "position": "Senior Data & AI Consultant",
+      "location": "Amsterdam, Netherlands",
+      "locations": [
+        "Amsterdam, Netherlands"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
+      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/8007989003?gh_jid=8007989003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/8007989003?gh_jid=8007989003",
+      "postedAt": "2026-11-30T06:47:27-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-celonis-8207711003",
+      "company": "Celonis",
+      "position": " Senior Deployment Engineer",
+      "location": "Madrid, Spain",
+      "locations": [
+        "Madrid, Spain"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
+      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/8207711003?gh_jid=8207711003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/8207711003?gh_jid=8207711003",
+      "postedAt": "2026-11-30T06:47:27-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-celonis-8173282003",
+      "company": "Celonis",
+      "position": "Senior Deployment Engineer - Financial Services",
+      "location": "New York, US, New York",
+      "locations": [
+        "New York, US, New York"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
+      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/8173282003?gh_jid=8173282003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/8173282003?gh_jid=8173282003",
+      "postedAt": "2026-11-30T06:47:27-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-celonis-8173340003",
+      "company": "Celonis",
+      "position": "Senior Deployment Engineer - Health and Life Sciences",
+      "location": "New York, US, New York",
+      "locations": [
+        "New York, US, New York"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
+      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/8173340003?gh_jid=8173340003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/8173340003?gh_jid=8173340003",
+      "postedAt": "2026-11-30T06:47:27-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-binance-5004445101",
+      "company": "Binance",
+      "position": "Data Analyst (12 months contract)",
+      "location": "Hong Kong · Malaysia · Singapore",
+      "locations": [
+        "Hong Kong",
+        "Malaysia",
+        "Singapore"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an...",
+      "applyUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5004445101",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5004445101",
+      "postedAt": "2026-11-30T03:31:48-05:00",
+      "tags": [
+        "Claude Code",
+        "Python"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "as-hud-cec34363-8f4f-439f-9b1e-663cec3ac23f",
+      "company": "Hud",
+      "position": "Research Engineer, Simulation",
+      "location": "San Francisco",
+      "locations": [
+        "San Francisco"
+      ],
+      "remote": false,
+      "salary": "$135,000 - $230,000",
+      "description": "ABOUT HUD\n\nHUD https://www.hud.ai/'s mission is to build reliable, fair and open infrastructure for AI data. We want data to be valuable for the people who create it and trustworthy for the labs that train on it. Our team is a quickly growing group of researchers, engineers and operators building...",
+      "applyUrl": "https://jobs.ashbyhq.com/hud/cec34363-8f4f-439f-9b1e-663cec3ac23f",
+      "source": "Ashby",
+      "sourceUrl": "https://jobs.ashbyhq.com/hud/cec34363-8f4f-439f-9b1e-663cec3ac23f",
+      "postedAt": "2026-11-30T02:45:47.130+00:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "AWS",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "as-blooming-health-a3ef9ed6-bfe0-4974-b1a7-2462a0769d64",
+      "company": "Blooming Health",
+      "position": "Sr. Staff Software Engineer, Platform",
+      "location": "New York",
+      "locations": [
+        "New York"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Sr. Staff Software Engineer, Platform\n\nAbout Blooming Health\n\nBlooming Health is on a mission to transform social care! Our AI-powered platform identifies\n\nsocial needs and barriers by continuously collecting real-time data from member interactions\n\nand screenings. It then drives action through...",
+      "applyUrl": "https://jobs.ashbyhq.com/blooming-health/a3ef9ed6-bfe0-4974-b1a7-2462a0769d64",
+      "source": "Ashby",
+      "sourceUrl": "https://jobs.ashbyhq.com/blooming-health/a3ef9ed6-bfe0-4974-b1a7-2462a0769d64",
+      "postedAt": "2026-11-29T22:56:15.543+00:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "PostgreSQL",
+        "AWS",
+        "GCP",
+        "Azure",
+        "Redis",
+        "MongoDB"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-deliveroo-8243077",
+      "company": "Deliveroo ",
+      "position": "Senior Software Engineer, Backend - New Verticals",
+      "location": "London, United Kingdom - Deliveroo",
+      "locations": [
+        "London, United Kingdom - Deliveroo"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Our Global Structure Deliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. Together, we’re unlocking new possibilities as one global team....",
+      "applyUrl": "https://job-boards.greenhouse.io/deliveroo/jobs/8243077",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/deliveroo/jobs/8243077",
+      "postedAt": "2026-11-29T21:30:29-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Rust",
+        "Go",
+        "PostgreSQL",
+        "Cursor",
+        "Ruby",
+        "Rails",
+        "Redis",
+        "MySQL"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-vercel-6210353004",
+      "company": "Vercel",
+      "position": "Product Manager, Software Factory",
+      "location": "Hybrid - San Francisco",
+      "locations": [
+        "Hybrid - San Francisco"
+      ],
+      "remote": false,
+      "salary": "$208,000 - $312,000",
+      "description": "About Vercel: Vercel is the agentic infrastructure company, freeing people and agents to ship what's next. For more than a decade we've helped builders move from idea to production with speed, security, and exceptional developer experience. Now we're scaling our products for both agents and people...",
+      "applyUrl": "https://job-boards.greenhouse.io/vercel/jobs/6210353004",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/vercel/jobs/6210353004",
+      "postedAt": "2026-11-29T20:19:23-05:00",
+      "tags": [
+        "Claude Code"
+      ],
+      "companyIcon": "https://vercel.com/favicon.ico"
+    },
+    {
+      "id": "gr-vercel-5579560004",
+      "company": "Vercel",
+      "position": "Senior Brand Designer",
+      "location": "Hybrid - San Francisco, New York City",
+      "locations": [
+        "Hybrid - San Francisco, New York City"
+      ],
+      "remote": false,
+      "salary": "$156,000-$234,000",
+      "description": "About Vercel: Vercel is the agentic infrastructure company, freeing people and agents to ship what's next. For more than a decade we've helped builders move from idea to production with speed, security, and exceptional developer experience. Now we're scaling our products for both agents and people...",
+      "applyUrl": "https://job-boards.greenhouse.io/vercel/jobs/5579560004",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/vercel/jobs/5579560004",
+      "postedAt": "2026-11-29T20:19:23-05:00",
+      "tags": [
+        "Claude Code",
+        "JavaScript",
+        "Cursor"
+      ],
+      "companyIcon": "https://vercel.com/favicon.ico"
+    },
+    {
+      "id": "as-Superhuman%20Platform%20Inc-83e68366-1ffe-401e-a494-c8ee4802e0bf",
+      "company": "Superhuman Platform Inc",
+      "position": "Software Engineer, Backend - GPTZero (NYC)",
+      "location": "Hub - Toronto",
+      "locations": [
+        "Hub - Toronto"
+      ],
+      "remote": false,
+      "salary": "$171K – $278.8K • Offers Equity • Multiple Ranges",
+      "description": "The location for this role is our NYC office in the Flatiron District. Our hybrid model, with a minimum of two days per week (Tuesdays and Thursdays), gives team members the best of both worlds, with plenty of focus time and in-person collaboration that foster trust, innovation, and a strong team...",
+      "applyUrl": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/83e68366-1ffe-401e-a494-c8ee4802e0bf",
+      "source": "Ashby",
+      "sourceUrl": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/83e68366-1ffe-401e-a494-c8ee4802e0bf",
+      "postedAt": "2026-11-29T19:00:06.992+00:00",
+      "tags": [
+        "Claude Code",
+        "React",
+        "TypeScript",
+        "Go",
+        "Node.js",
+        "AWS",
+        "Cursor",
+        "Copilot",
+        "Java"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "as-Superhuman%20Platform%20Inc-040989ba-8572-4cac-bfb2-8c47f2813dac",
+      "company": "Superhuman Platform Inc",
+      "position": "Software Engineer, Backend - GPTZero (Toronto)",
+      "location": "Hub - Toronto",
+      "locations": [
+        "Hub - Toronto"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "This role is based in Toronto. Our team works hybrid out of our downtown Toronto office, with in-office days on Tuesdays and Thursdays, plus weekly in-person hackathon nights. We're a fast-moving, tight-knit team that does its best work together, so this role is not available fully...",
+      "applyUrl": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/040989ba-8572-4cac-bfb2-8c47f2813dac",
+      "source": "Ashby",
+      "sourceUrl": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/040989ba-8572-4cac-bfb2-8c47f2813dac",
+      "postedAt": "2026-11-29T19:00:01.555+00:00",
+      "tags": [
+        "Claude Code",
+        "React",
+        "TypeScript",
+        "Go",
+        "Node.js",
+        "AWS",
+        "Cursor",
+        "Copilot",
+        "Java"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-yoodliinc-4511546009",
+      "company": "Yoodli AI Roleplays",
+      "position": "AI Professional Services Consultant",
+      "location": "Seattle, WA",
+      "locations": [
+        "Seattle, WA"
+      ],
+      "remote": false,
+      "salary": "$120,000 - $150,000",
+      "description": "Who we are Yoodli helps people get measurably better in their careers. We help individuals achieve this by helping them land their job, onboard at their companies, learn new skills, practice a speech, sales pitch or difficult conversation, and then take your Yoodli coach with you from one role to...",
+      "applyUrl": "https://job-boards.greenhouse.io/yoodliinc/jobs/4511546009",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/yoodliinc/jobs/4511546009",
+      "postedAt": "2026-11-29T15:44:45-05:00",
+      "tags": [
+        "Claude Code"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-opswat-4533753005",
+      "company": "OPSWAT",
+      "position": "AI-Native Software Engineer (Back-end, Go)",
+      "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+      "locations": [
+        "Ho Chi Minh City, Ho Chi Minh City, Vietnam"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "OPSWAT , a global leader in IT, OT , and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over...",
+      "applyUrl": "https://www.opswat.com/jobs/4533753005?gh_jid=4533753005",
+      "source": "Greenhouse",
+      "sourceUrl": "https://www.opswat.com/jobs/4533753005?gh_jid=4533753005",
+      "postedAt": "2026-11-29T10:25:59-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Go",
+        "Azure",
+        "Docker",
+        "Kubernetes",
+        "Cursor",
+        "Copilot",
+        "Java",
+        "MongoDB"
       ],
       "companyIcon": ""
     },
@@ -758,35 +1254,6 @@
         "Azure",
         "Cursor",
         "Copilot"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-deliveroo-8243077",
-      "company": "Deliveroo ",
-      "position": "Senior Software Engineer, Backend - New Verticals",
-      "location": "London, United Kingdom - Deliveroo",
-      "locations": [
-        "London, United Kingdom - Deliveroo"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Our Global Structure Deliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. Together, we’re unlocking new possibilities as one global team....",
-      "applyUrl": "https://job-boards.greenhouse.io/deliveroo/jobs/8243077",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/deliveroo/jobs/8243077",
-      "postedAt": "2026-11-26T10:17:57-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Rust",
-        "Go",
-        "PostgreSQL",
-        "Cursor",
-        "Ruby",
-        "Rails",
-        "Redis",
-        "MySQL"
       ],
       "companyIcon": ""
     },
@@ -1573,19 +2040,19 @@
       "companyIcon": "https://mattermost.com/favicon.ico"
     },
     {
-      "id": "gr-mattermost-5405811008",
+      "id": "gr-mattermost-5405812008",
       "company": "Mattermost",
       "position": "Staff Full Stack Engineer",
-      "location": "United States",
+      "location": "Toronto, Ontario, Canada",
       "locations": [
-        "United States"
+        "Toronto, Ontario, Canada"
       ],
       "remote": false,
-      "salary": "$172,724 – $227,135",
+      "salary": "$195,001 – $238,965",
       "description": "Mattermost is the leading collaborative workflow platform for defense, intelligence, security, and critical infrastructure. Trusted by the U.S. Department of War and Fortune 500s, our platform runs on-premises and in private clouds, delivering secure messaging, file sharing, workflow automation,...",
-      "applyUrl": "https://job-boards.greenhouse.io/mattermost/jobs/5405811008",
+      "applyUrl": "https://job-boards.greenhouse.io/mattermost/jobs/5405812008",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/mattermost/jobs/5405811008",
+      "sourceUrl": "https://job-boards.greenhouse.io/mattermost/jobs/5405812008",
       "postedAt": "2026-11-25T13:32:18-05:00",
       "tags": [
         "Claude Code",
@@ -1673,19 +2140,19 @@
       "companyIcon": "https://stripe.com/favicon.ico"
     },
     {
-      "id": "gr-epicgames-6206041004",
+      "id": "gr-epicgames-6206043004",
       "company": "Epic Games",
       "position": "Lead Gameplay Programmer",
-      "location": "BLANK,BLANK,Multiple Locations",
+      "location": "Porto Alegre,Rio Grande do Sul,Brazil",
       "locations": [
-        "BLANK,BLANK,Multiple Locations"
+        "Porto Alegre,Rio Grande do Sul,Brazil"
       ],
       "remote": false,
       "salary": "",
       "description": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive...",
-      "applyUrl": "https://epicgames.com/careers/jobs/6206041004?gh_jid=6206041004",
+      "applyUrl": "https://epicgames.com/careers/jobs/6206043004?gh_jid=6206043004",
       "source": "Greenhouse",
-      "sourceUrl": "https://epicgames.com/careers/jobs/6206041004?gh_jid=6206041004",
+      "sourceUrl": "https://epicgames.com/careers/jobs/6206043004?gh_jid=6206043004",
       "postedAt": "2026-11-25T10:55:54-05:00",
       "tags": [
         "Claude Code"
@@ -1693,19 +2160,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-epicgames-6122977004",
+      "id": "gr-epicgames-6122975004",
       "company": "Epic Games",
       "position": "Principal Engineer, AI Platform",
-      "location": "BLANK,BLANK,Multiple Locations",
+      "location": "Cary,North Carolina,United States",
       "locations": [
-        "BLANK,BLANK,Multiple Locations"
+        "Cary,North Carolina,United States"
       ],
       "remote": false,
       "salary": "",
       "description": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive...",
-      "applyUrl": "https://epicgames.com/careers/jobs/6122977004?gh_jid=6122977004",
+      "applyUrl": "https://epicgames.com/careers/jobs/6122975004?gh_jid=6122975004",
       "source": "Greenhouse",
-      "sourceUrl": "https://epicgames.com/careers/jobs/6122977004?gh_jid=6122977004",
+      "sourceUrl": "https://epicgames.com/careers/jobs/6122975004?gh_jid=6122975004",
       "postedAt": "2026-11-25T10:55:54-05:00",
       "tags": [
         "Claude Code",
@@ -2087,32 +2554,6 @@
         "Copilot",
         "Redis",
         "MongoDB",
-        "MCP"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-opswat-4478668005",
-      "company": "OPSWAT",
-      "position": "AI Engineer - Quality Engineering",
-      "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
-      "locations": [
-        "Ho Chi Minh City, Ho Chi Minh City, Vietnam"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "OPSWAT , a global leader in IT, OT , and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over...",
-      "applyUrl": "https://www.opswat.com/jobs/4478668005?gh_jid=4478668005",
-      "source": "Greenhouse",
-      "sourceUrl": "https://www.opswat.com/jobs/4478668005?gh_jid=4478668005",
-      "postedAt": "2026-11-25T04:18:16-05:00",
-      "tags": [
-        "Claude Code",
-        "TypeScript",
-        "Python",
-        "Docker",
-        "Cursor",
-        "Copilot",
         "MCP"
       ],
       "companyIcon": ""
@@ -2677,19 +3118,19 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "gr-fivetran-8003720003",
+      "id": "gr-fivetran-8003725003",
       "company": "Fivetran",
       "position": "Senior Software Engineer, Orchestration",
-      "location": "Denver, Colorado, United States, AMER",
+      "location": "Oakland, California, United States",
       "locations": [
-        "Denver, Colorado, United States, AMER"
+        "Oakland, California, United States"
       ],
       "remote": false,
       "salary": "",
       "description": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more...",
-      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=8003720003",
+      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=8003725003",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=8003720003",
+      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=8003725003",
       "postedAt": "2026-11-24T18:30:45-05:00",
       "tags": [
         "Claude Code",
@@ -4372,29 +4813,6 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-binance-5004445101",
-      "company": "Binance",
-      "position": "Data Analyst (12 months contract)",
-      "location": "Hong Kong · Malaysia · Singapore",
-      "locations": [
-        "Hong Kong",
-        "Malaysia",
-        "Singapore"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an...",
-      "applyUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5004445101",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5004445101",
-      "postedAt": "2026-11-23T01:48:12-05:00",
-      "tags": [
-        "Claude Code",
-        "Python"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "gr-binance-5002565101",
       "company": "Binance",
       "position": "Pioneer Talent Program - Research Data Scientist (APAC Remote)",
@@ -4701,26 +5119,6 @@
         "MCP"
       ],
       "companyIcon": ""
-    },
-    {
-      "id": "gr-vercel-6210353004",
-      "company": "Vercel",
-      "position": "Product Manager, Software Factory",
-      "location": "Hybrid - San Francisco",
-      "locations": [
-        "Hybrid - San Francisco"
-      ],
-      "remote": false,
-      "salary": "$208,000 - $312,000",
-      "description": "About Vercel: Vercel is the agentic infrastructure company, freeing people and agents to ship what's next. For more than a decade we've helped builders move from idea to production with speed, security, and exceptional developer experience. Now we're scaling our products for both agents and people...",
-      "applyUrl": "https://job-boards.greenhouse.io/vercel/jobs/6210353004",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/vercel/jobs/6210353004",
-      "postedAt": "2026-11-20T16:27:28-05:00",
-      "tags": [
-        "Claude Code"
-      ],
-      "companyIcon": "https://vercel.com/favicon.ico"
     },
     {
       "id": "as-netboxlabs-79610104-659b-4a7a-bb21-1817d4d34c5d",
@@ -5630,26 +6028,6 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-yoodliinc-4511546009",
-      "company": "Yoodli AI Roleplays",
-      "position": "AI Professional Services Consultant",
-      "location": "Seattle, WA",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "remote": false,
-      "salary": "$120,000 - $150,000",
-      "description": "Who we are Yoodli helps people get measurably better in their careers. We help individuals achieve this by helping them land their job, onboard at their companies, learn new skills, practice a speech, sales pitch or difficult conversation, and then take your Yoodli coach with you from one role to...",
-      "applyUrl": "https://job-boards.greenhouse.io/yoodliinc/jobs/4511546009",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/yoodliinc/jobs/4511546009",
-      "postedAt": "2026-11-19T18:36:56-05:00",
-      "tags": [
-        "Claude Code"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "gr-assuresoften-4730866006",
       "company": "AssureSoft - Careers",
       "position": "Senior Tech Lead",
@@ -6437,50 +6815,6 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-celonis-7683435003",
-      "company": "Celonis",
-      "position": "Lead Deployment Engineer",
-      "location": "Munich, Germany",
-      "locations": [
-        "Munich, Germany"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
-      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/7683435003?gh_jid=7683435003",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/7683435003?gh_jid=7683435003",
-      "postedAt": "2026-11-19T05:35:09-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-celonis-7683444003",
-      "company": "Celonis",
-      "position": "Senior/ Lead Data & AI Consultant",
-      "location": "Madrid, Spain",
-      "locations": [
-        "Madrid, Spain"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
-      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/7683444003?gh_jid=7683444003",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/7683444003?gh_jid=7683444003",
-      "postedAt": "2026-11-19T05:23:30-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "as-polygon-labs-88441980-1cb0-46a2-ae01-ee358650fd6c",
       "company": "Polygon Labs",
       "position": "BSA/AML Officer",
@@ -6977,182 +7311,6 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "gr-celonis-8037503003",
-      "company": "Celonis",
-      "position": "Deployment Engineer - London",
-      "location": "London, United Kingdom",
-      "locations": [
-        "London, United Kingdom"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
-      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/8037503003?gh_jid=8037503003",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/8037503003?gh_jid=8037503003",
-      "postedAt": "2026-11-18T13:05:52-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-celonis-7972958003",
-      "company": "Celonis",
-      "position": "Enterprise AI Consultant",
-      "location": "Munich, Germany",
-      "locations": [
-        "Munich, Germany"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
-      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/7972958003?gh_jid=7972958003",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/7972958003?gh_jid=7972958003",
-      "postedAt": "2026-11-18T13:05:52-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-celonis-7727306003",
-      "company": "Celonis",
-      "position": "Lead Deployment Architect",
-      "location": "Munich, Germany",
-      "locations": [
-        "Munich, Germany"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
-      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/7727306003?gh_jid=7727306003",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/7727306003?gh_jid=7727306003",
-      "postedAt": "2026-11-18T13:05:52-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-celonis-7928952003",
-      "company": "Celonis",
-      "position": "Lead Deployment Architect - AI",
-      "location": "Munich, Germany",
-      "locations": [
-        "Munich, Germany"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
-      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/7928952003?gh_jid=7928952003",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/7928952003?gh_jid=7928952003",
-      "postedAt": "2026-11-18T13:05:52-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-celonis-8042510003",
-      "company": "Celonis",
-      "position": "Principal Deployment Engineer ",
-      "location": "Tokyo, Japan",
-      "locations": [
-        "Tokyo, Japan"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
-      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/8042510003?gh_jid=8042510003",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/8042510003?gh_jid=8042510003",
-      "postedAt": "2026-11-18T13:05:52-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-celonis-8007989003",
-      "company": "Celonis",
-      "position": "Senior Data & AI Consultant",
-      "location": "Amsterdam, Netherlands",
-      "locations": [
-        "Amsterdam, Netherlands"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
-      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/8007989003?gh_jid=8007989003",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/8007989003?gh_jid=8007989003",
-      "postedAt": "2026-11-18T13:05:52-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-celonis-8207711003",
-      "company": "Celonis",
-      "position": " Senior Deployment Engineer",
-      "location": "Madrid, Spain",
-      "locations": [
-        "Madrid, Spain"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
-      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/8207711003?gh_jid=8207711003",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/8207711003?gh_jid=8207711003",
-      "postedAt": "2026-11-18T13:05:52-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-celonis-8173282003",
-      "company": "Celonis",
-      "position": "Senior Deployment Engineer - Financial Services",
-      "location": "New York, US, New York",
-      "locations": [
-        "New York, US, New York"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
-      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/8173282003?gh_jid=8173282003",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/8173282003?gh_jid=8173282003",
-      "postedAt": "2026-11-18T13:05:52-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "gr-optimal-5481478008",
       "company": "Optimal Market Technologies, LLC",
       "position": "Senior Software Engineer",
@@ -7495,27 +7653,6 @@
       "postedAt": "2026-11-18T04:02:37.411000+00:00",
       "tags": [
         "Claude Code"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-nuvolar-5040903101",
-      "company": "Nuvolar",
-      "position": "Senior Salesforce Developer",
-      "location": "Spain",
-      "locations": [
-        "Spain"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "We are a global technology consulting company specializing in IT solutions, cloud-based platforms, mobile and web applications, and training and support services. With over 14 years of experience and a multicultural team of more than 100 professionals , we deliver projects for highly complex...",
-      "applyUrl": "https://job-boards.eu.greenhouse.io/nuvolar/jobs/5040903101",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.eu.greenhouse.io/nuvolar/jobs/5040903101",
-      "postedAt": "2026-11-18T03:09:08-05:00",
-      "tags": [
-        "Claude Code",
-        "Copilot"
       ],
       "companyIcon": ""
     },
@@ -8063,7 +8200,7 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-andurilindustries-5251234007",
+      "id": "gr-andurilindustries-5198870007",
       "company": "Anduril Industries",
       "position": "Senior Quality Engineer, Analytics",
       "location": "Ashville, Ohio, United States",
@@ -8073,9 +8210,9 @@
       "remote": false,
       "salary": "",
       "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how...",
-      "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5251234007?gh_jid=5251234007",
+      "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5198870007?gh_jid=5198870007",
       "source": "Greenhouse",
-      "sourceUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5251234007?gh_jid=5251234007",
+      "sourceUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5198870007?gh_jid=5198870007",
       "postedAt": "2026-11-16T21:23:01-05:00",
       "tags": [
         "Claude Code",
@@ -9534,28 +9671,6 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-vercel-5579560004",
-      "company": "Vercel",
-      "position": "Senior Brand Designer",
-      "location": "Hybrid - San Francisco, New York City",
-      "locations": [
-        "Hybrid - San Francisco, New York City"
-      ],
-      "remote": false,
-      "salary": "$156,000-$234,000",
-      "description": "About Vercel: Vercel is the agentic infrastructure company, freeing people and agents to ship what's next. For more than a decade we've helped builders move from idea to production with speed, security, and exceptional developer experience. Now we're scaling our products for both agents and people...",
-      "applyUrl": "https://job-boards.greenhouse.io/vercel/jobs/5579560004",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/vercel/jobs/5579560004",
-      "postedAt": "2026-11-13T12:40:27-05:00",
-      "tags": [
-        "Claude Code",
-        "JavaScript",
-        "Cursor"
-      ],
-      "companyIcon": "https://vercel.com/favicon.ico"
-    },
-    {
       "id": "as-katana-58ca3141-e644-40e7-83fd-f409fe3e82bc",
       "company": "Katana",
       "position": "Custom Solutions Builder",
@@ -9572,33 +9687,6 @@
       "postedAt": "2026-11-13T12:20:00.299+00:00",
       "tags": [
         "Claude Code"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-humaninterest-8319689",
-      "company": "Human Interest",
-      "position": "Senior Software Engineer - Mobile",
-      "location": "United States, Remote",
-      "locations": [
-        "United States, Remote"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "Human Interest is on a mission to ensure that people in all lines of work have access to retirement benefits. More than half of all working Americans are not saving enough for their future. Too often, it’s because they are employed by a company that doesn’t offer a retirement plan. Human Interest...",
-      "applyUrl": "https://job-boards.greenhouse.io/humaninterest/jobs/8319689",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/humaninterest/jobs/8319689",
-      "postedAt": "2026-11-13T10:22:35-05:00",
-      "tags": [
-        "Claude Code",
-        "React Native",
-        "TypeScript",
-        "Firebase",
-        "AWS",
-        "Cursor",
-        "Swift",
-        "Kotlin"
       ],
       "companyIcon": ""
     },
@@ -9659,32 +9747,6 @@
         "Cursor",
         "Ruby",
         "Redis",
-        "MCP"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-exadelinc-6236105004",
-      "company": "Exadel Inc (Website)",
-      "position": "Senior Full-Stack Software Engineer",
-      "location": "Poland",
-      "locations": [
-        "Poland"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Why Join Exadel We’re an AI-first global tech company with 25+ years of engineering leadership, 2,000+ team members, and 500+ active projects powering Fortune 500 clients, including HBO, Microsoft, Google, and Starbucks. From AI platforms to digital transformation, we partner with enterprise...",
-      "applyUrl": "https://job-boards.greenhouse.io/exadelinc/jobs/6236105004",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/exadelinc/jobs/6236105004",
-      "postedAt": "2026-11-13T07:52:46-05:00",
-      "tags": [
-        "React",
-        "Next.js",
-        "Python",
-        "Node.js",
-        "AWS",
-        "Vue.js",
         "MCP"
       ],
       "companyIcon": ""
@@ -10704,34 +10766,6 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-babylist-6238429004",
-      "company": "Babylist",
-      "position": "Staff Software Engineer, Search",
-      "location": "United States",
-      "locations": [
-        "United States"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "What the Role Is We’re hiring a Staff Software Engineer who’ll be the technical lead for a new Search team at Babylist. This new team will be focused on moving Babylist’s search capability in-house, making our search results more relevant and personalized, and partnering with other teams to...",
-      "applyUrl": "https://job-boards.greenhouse.io/babylist/jobs/6238429004",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/babylist/jobs/6238429004",
-      "postedAt": "2026-11-11T10:42:03-05:00",
-      "tags": [
-        "Claude Code",
-        "React",
-        "TypeScript",
-        "AWS",
-        "Kubernetes",
-        "Swift",
-        "Kotlin",
-        "Rails",
-        "MySQL"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "as-hud-86ddc141-6c56-4c81-a708-290a1ecbbef9",
       "company": "Hud",
       "position": "GTM Associate - San Francisco",
@@ -10763,7 +10797,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "關於 Plaud Inc.\n\nPlaud 致力於打造專為專業人士設計的真實世界 AI 介面，協助放大智慧、提升生產力與工作表現。自 2023 年以來，Plaud 已深受全球 170 多個國家及地區、超過 3,000,000 名用戶的喜愛。我們的使命是放大人類智慧：捕捉、結構化並持續累積對話中產生的智慧，讓人們思考得更好、決策得更快、執行得更清晰。\n\nPlaud Inc. 為一家於美國德拉瓦州註冊、總部位於舊金山的公司。我們已通過 GDPR、SOC 2 Type II、HIPAA 及 EN 18031 等合規認證，致力於以最高標準保障資料安全與隱私。\n\n想進一步了解 Plaud，歡迎造訪...",
+      "description": "關於 Plaud Inc.\n\nPlaud 致力於打造專為專業人士設計的真實世界 AI 介面，協助放大智慧、提升生產力與工作表現。自 2023 年以來，Plaud 已深受全球 170 多個國家及地區、超過 3,000,000 名用戶的喜愛。我們的使命是放大人類智慧：捕捉、結構化並持續累積對話中產生的智慧，讓人們思考得更好、決策得更快、執行得更清晰。\n\nPlaud Inc. 為一家於美國德拉瓦州註冊、總部位於舊金山的公司。我們已通過 GDPR、SOC 2 Type II、HIPAA、ISO 27001、ISO 27701 及 EN 18031...",
       "applyUrl": "https://jobs.ashbyhq.com/Plaud/87fdda05-dc6a-4d06-8d56-1aebd451cc50",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/Plaud/87fdda05-dc6a-4d06-8d56-1aebd451cc50",
@@ -14191,35 +14225,6 @@
       "companyIcon": ""
     },
     {
-      "id": "as-chamelio-b71809e1-4d9e-462e-b432-5d9c59adc8e8",
-      "company": "Chamelio",
-      "position": "Senior Backend Engineer",
-      "location": "Tel Aviv",
-      "locations": [
-        "Tel Aviv"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "ABOUT CHAMELIO-\n\nChamelio is revolutionizing legal tech with an AI-powered Legal Intelligence Platform trusted by hyper-growth tech leaders including Wiz, Socure, and Wix. We integrate deeply with enterprise ecosystems (Salesforce and beyond) to help in-house legal teams automate complex workflows,...",
-      "applyUrl": "https://jobs.ashbyhq.com/chamelio/b71809e1-4d9e-462e-b432-5d9c59adc8e8",
-      "source": "Ashby",
-      "sourceUrl": "https://jobs.ashbyhq.com/chamelio/b71809e1-4d9e-462e-b432-5d9c59adc8e8",
-      "postedAt": "2026-11-03T11:16:19.051+00:00",
-      "tags": [
-        "Claude Code",
-        "TypeScript",
-        "Python",
-        "PostgreSQL",
-        "AWS",
-        "Docker",
-        "Cursor",
-        "Copilot",
-        "Redis",
-        "MongoDB"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "gr-rivasolutionsinc-4476414009",
       "company": "RIVA Solutions, Inc.",
       "position": "Artificial Intelligence and Machine Learning Engineer",
@@ -14601,6 +14606,34 @@
         "Docker",
         "Copilot",
         "MCP"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-babylist-6241534004",
+      "company": "Babylist",
+      "position": "Staff Software Engineer, Search",
+      "location": "Canada",
+      "locations": [
+        "Canada"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "What the Role Is We’re hiring a Staff Software Engineer who’ll be the technical lead for a new Search team at Babylist. This new team will be focused on moving Babylist’s search capability in-house, making our search results more relevant and personalized, and partnering with other teams to...",
+      "applyUrl": "https://job-boards.greenhouse.io/babylist/jobs/6241534004",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/babylist/jobs/6241534004",
+      "postedAt": "2026-11-02T17:15:57-05:00",
+      "tags": [
+        "Claude Code",
+        "React",
+        "TypeScript",
+        "AWS",
+        "Kubernetes",
+        "Swift",
+        "Kotlin",
+        "Rails",
+        "MySQL"
       ],
       "companyIcon": ""
     },
@@ -15551,19 +15584,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-alphasense-8887127002",
+      "id": "gr-alphasense-8860806002",
       "company": "AlphaSense",
       "position": "Product Manager, New Content Initiatives and Analysis",
-      "location": "Remote - United Kingdom",
+      "location": "Remote - United States",
       "locations": [
-        "Remote - United Kingdom"
+        "Remote - United States"
       ],
       "remote": true,
       "salary": "",
       "description": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over...",
-      "applyUrl": "https://job-boards.greenhouse.io/alphasense/jobs/8887127002",
+      "applyUrl": "https://job-boards.greenhouse.io/alphasense/jobs/8860806002",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/alphasense/jobs/8887127002",
+      "sourceUrl": "https://job-boards.greenhouse.io/alphasense/jobs/8860806002",
       "postedAt": "2026-10-30T09:54:20-04:00",
       "tags": [
         "Claude Code"
@@ -17277,36 +17310,6 @@
         "Redis",
         "MongoDB",
         "MySQL"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "as-hud-8dc43ee3-21ad-42ba-8cf9-34fdeecfcf58",
-      "company": "Hud",
-      "position": "Design Engineer",
-      "location": "San Francisco · Singapore · Remote (Asia) · Remote (North America)",
-      "locations": [
-        "San Francisco",
-        "Singapore",
-        "Remote (Asia)",
-        "Remote (North America)"
-      ],
-      "remote": true,
-      "salary": "$100K – $225K",
-      "description": "ABOUT HUD\n\nHUD https://www.hud.ai/'s mission is to build reliable, fair and open infrastructure for AI data. We want data to be valuable for the people who create it and trustworthy for the labs that train on it. Our team is a quickly growing group of researchers, engineers and operators building...",
-      "applyUrl": "https://jobs.ashbyhq.com/hud/8dc43ee3-21ad-42ba-8cf9-34fdeecfcf58",
-      "source": "Ashby",
-      "sourceUrl": "https://jobs.ashbyhq.com/hud/8dc43ee3-21ad-42ba-8cf9-34fdeecfcf58",
-      "postedAt": "2026-10-24T02:00:06.298+00:00",
-      "tags": [
-        "Claude Code",
-        "React",
-        "Next.js",
-        "TypeScript",
-        "Python",
-        "AWS",
-        "Cursor",
-        "Tailwind"
       ],
       "companyIcon": ""
     },
@@ -19368,36 +19371,6 @@
       "companyIcon": ""
     },
     {
-      "id": "as-docker-48ef7134-5d54-4662-b8d3-a70b55eb9a58",
-      "company": "Docker",
-      "position": "Senior Software Engineer, AI Developer Tools",
-      "location": "San Francisco, CA · Seattle, WA",
-      "locations": [
-        "San Francisco, CA",
-        "Seattle, WA"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "ABOUT DOCKER\n\nDocker is the platform at the center of how intelligent software gets built. For more than a decade, Docker has helped millions of developers and thousands of organizations build, ship, and run software consistently across any environment. Today, Docker extends that same trust to the...",
-      "applyUrl": "https://jobs.ashbyhq.com/docker/48ef7134-5d54-4662-b8d3-a70b55eb9a58",
-      "source": "Ashby",
-      "sourceUrl": "https://jobs.ashbyhq.com/docker/48ef7134-5d54-4662-b8d3-a70b55eb9a58",
-      "postedAt": "2026-10-14T14:25:06.621+00:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Rust",
-        "Go",
-        "AWS",
-        "GCP",
-        "Azure",
-        "Docker",
-        "Kubernetes",
-        "Java"
-      ],
-      "companyIcon": "https://docker.com/favicon.ico"
-    },
-    {
       "id": "as-docker-87bda848-01ed-4641-beaa-829373d0ed56",
       "company": "Docker",
       "position": "Staff Software Engineer, AI Developer Tools",
@@ -21054,7 +21027,7 @@
         "United States"
       ],
       "remote": false,
-      "salary": "$197,300-$394,600",
+      "salary": "",
       "description": "Lead our most strategic enterprise agentic AI engagements, and set the standard for how Intelligence Center X is brought to customers.\nAbout Intelligence Center X\nIntelligence Center X (ICX) is Siemens' industrial AI platform. ICX combines Siemens' own core graph, ontology, machine learning and...",
       "applyUrl": "https://jobs.lever.co/mendix/91b5c524-e36b-4e5e-9d1c-f42854fbf638",
       "source": "Lever",
@@ -21233,19 +21206,19 @@
       "companyIcon": "https://decagon.ai/favicon.ico"
     },
     {
-      "id": "gr-powerdigitalmarketing-5219545007",
+      "id": "gr-powerdigitalmarketing-5219546007",
       "company": "Power Digital",
       "position": "Data Engineer, AI & Analytics",
-      "location": "Remote - Brazil",
+      "location": "Remote - Ecuador",
       "locations": [
-        "Remote - Brazil"
+        "Remote - Ecuador"
       ],
       "remote": true,
       "salary": "",
       "description": "Who We Are: Power Digital is an AI-Native Growth Firm built at the intersection of world-class talent and proprietary technology. We help leading and emerging brands grow by combining deep vertical expertise, strategic thinking, and enterprise intelligence to drive measurable business outcomes. For...",
-      "applyUrl": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5219545007",
+      "applyUrl": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5219546007",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5219545007",
+      "sourceUrl": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5219546007",
       "postedAt": "2026-09-29T18:01:10-04:00",
       "tags": [
         "Claude Code",
@@ -22090,19 +22063,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-babylist-5678188004",
+      "id": "gr-babylist-6103791004",
       "company": "Babylist",
       "position": "Staff Software Engineer",
-      "location": "Canada",
+      "location": "United States",
       "locations": [
-        "Canada"
+        "United States"
       ],
       "remote": false,
       "salary": "",
       "description": "What The Role Is As a Staff Engineer at Babylist, you own some of our hardest domains and decide where they go. Millions of families depend on what we build. Agents write most of the code now. So the hard part is yours: what to build, how it should work and whether what shipped was right. You're...",
-      "applyUrl": "https://job-boards.greenhouse.io/babylist/jobs/5678188004",
+      "applyUrl": "https://job-boards.greenhouse.io/babylist/jobs/6103791004",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/babylist/jobs/5678188004",
+      "sourceUrl": "https://job-boards.greenhouse.io/babylist/jobs/6103791004",
       "postedAt": "2026-09-03T17:15:06-04:00",
       "tags": [
         "Claude Code",
@@ -23676,10 +23649,8 @@
       "id": "le-sonarsource-12886fbe-a42c-4402-a92f-2c64ee73cfc8",
       "company": "Sonarsource",
       "position": "Director of AI Technical Marketing and Developer Engagement",
-      "location": "San Mateo, CA",
-      "locations": [
-        "San Mateo, CA"
-      ],
+      "location": "On-site",
+      "locations": [],
       "remote": false,
       "salary": "",
       "description": "Who is Sonar?\nSonar enables organizations to ship agentic code with confidence. Code creation is abundant, but confidence is scarce. Our core platform, SonarQube, verifies over 750 billion lines of code every day, delivering agentic verification and governance for all code. Trusted by more than 7...",
@@ -24113,32 +24084,6 @@
       "companyIcon": ""
     },
     {
-      "id": "as-Superhuman%20Platform%20Inc-e12c78e7-e9c5-4c2a-8573-d6ff88d933e8",
-      "company": "Superhuman Platform Inc",
-      "position": "Software Engineer, Front-End (Seattle)",
-      "location": "Hub - Seattle",
-      "locations": [
-        "Hub - Seattle"
-      ],
-      "remote": false,
-      "salary": "$163.5K – $235K • Offers Equity",
-      "description": "Superhuman offers a dynamic hybrid working model for this role. This flexible approach gives team members the best of both worlds: plenty of focus time along with in-person collaboration that helps foster trust, innovation, and a strong team culture.\n\n\n\n\nABOUT SUPERHUMAN\n\nSuperhuman is the AI...",
-      "applyUrl": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/e12c78e7-e9c5-4c2a-8573-d6ff88d933e8",
-      "source": "Ashby",
-      "sourceUrl": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/e12c78e7-e9c5-4c2a-8573-d6ff88d933e8",
-      "postedAt": "2026-05-26T21:41:46.028+00:00",
-      "tags": [
-        "Claude Code",
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "Go",
-        "Cursor",
-        "Copilot"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "as-trm-labs-0efa86f5-3b07-40b5-92e4-7f0df54e6639",
       "company": "Trm Labs",
       "position": "Senior Data Scientist, Full Stack (Brazil)",
@@ -24432,28 +24377,6 @@
         "Cursor",
         "Django",
         "GraphQL"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "as-Superhuman%20Platform%20Inc-dec2b506-c50f-40bd-aa36-f2d1ad8b8e4a",
-      "company": "Superhuman Platform Inc",
-      "position": "Staff Product Designer, Go",
-      "location": "Hub - San Francisco",
-      "locations": [
-        "Hub - San Francisco"
-      ],
-      "remote": false,
-      "salary": "$230K – $310K • Offers Equity",
-      "description": "Superhuman offers a dynamic hybrid working model for this role. This flexible approach gives team members the best of both worlds: plenty of focus time along with in-person collaboration that helps foster trust, innovation, and a strong team culture.\n\n\n\n\nABOUT SUPERHUMAN\n\nGrammarly is now part of...",
-      "applyUrl": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/dec2b506-c50f-40bd-aa36-f2d1ad8b8e4a",
-      "source": "Ashby",
-      "sourceUrl": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/dec2b506-c50f-40bd-aa36-f2d1ad8b8e4a",
-      "postedAt": "2026-04-14T22:27:41.629+00:00",
-      "tags": [
-        "Claude Code",
-        "Go",
-        "Cursor"
       ],
       "companyIcon": ""
     },
